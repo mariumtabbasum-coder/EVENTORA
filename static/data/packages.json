@@ -1,0 +1,55 @@
+[
+  {
+    "id": "PKG-01",
+    "tier": "01",
+    "name": "Essential Planning",
+    "audience": "Suitable for smaller gatherings and intimate events.",
+    "description": "Thoughtful structural guidance and timeline clarity for hosts managing intimate dinners, engagements, or private milestone evenings.",
+    "features": [
+      "Initial consultation",
+      "Event planning assistance",
+      "Basic event coordination",
+      "Timeline creation",
+      "Vendor coordination guidance"
+    ],
+    "ctaLabel": "Request a Custom Quote",
+    "featured": false
+  },
+  {
+    "id": "PKG-02",
+    "tier": "02",
+    "name": "Signature Events",
+    "audience": "Suitable for medium and premium celebrations.",
+    "description": "End-to-end creative concepting, decor alignment, and full event-day orchestration for corporate dinners, Mehndi nights, and brand launches.",
+    "features": [
+      "Full event planning",
+      "Event concept",
+      "Decor coordination",
+      "Vendor coordination",
+      "Event timeline",
+      "Event day coordination",
+      "Design consultation"
+    ],
+    "ctaLabel": "Request a Custom Quote",
+    "featured": true
+  },
+  {
+    "id": "PKG-03",
+    "tier": "03",
+    "name": "Luxury Experience",
+    "audience": "Suitable for elaborate weddings and premium events.",
+    "description": "Our flagship white-glove studio partnership covering custom spatial architecture, multi-day wedding production, and dedicated on-site directors.",
+    "features": [
+      "Comprehensive event planning",
+      "Customized event design",
+      "Venue coordination",
+      "Vendor management",
+      "Decor planning",
+      "Production coordination",
+      "Event day management",
+      "Dedicated planning support"
+    ],
+    "ctaLabel": "Request a Custom Quote",
+    "featured": false
+  }
+]

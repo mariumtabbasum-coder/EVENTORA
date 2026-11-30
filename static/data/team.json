@@ -1,0 +1,30 @@
+[
+  {
+    "id": "TEAM-01",
+    "name": "Zoya Alvi",
+    "role": "Event Director (Demo Profile)",
+    "portrait": "/static/images/team-director.jpg",
+    "bio": "Leads overall client strategy, budget architecture, and multi-day wedding and executive summit execution from concept to wrap."
+  },
+  {
+    "id": "TEAM-02",
+    "name": "Hamza Qureshi",
+    "role": "Creative Designer (Demo Profile)",
+    "portrait": "/static/images/team-designer.jpg",
+    "bio": "Directs custom moodboards, floral palettes, textile sourcing, and bespoke venue styling tailored to each host's story."
+  },
+  {
+    "id": "TEAM-03",
+    "name": "Sana Tariq",
+    "role": "Event Coordinator (Demo Profile)",
+    "portrait": "/static/images/team-coordinator.jpg",
+    "bio": "Orchestrates vendor schedules, guest hospitality logistics, run-of-show timelines, and calm on-site floor management."
+  },
+  {
+    "id": "TEAM-04",
+    "name": "Raza Mahmood",
+    "role": "Production Manager (Demo Profile)",
+    "portrait": "/static/images/team-production.jpg",
+    "bio": "Oversees architectural staging, spatial lighting plots, audio clarity, structural decor installations, and technical safety."
+  }
+]

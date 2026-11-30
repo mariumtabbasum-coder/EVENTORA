@@ -1,0 +1,34 @@
+[
+  {
+    "id": "TEST-01",
+    "clientName": "Maham & Bilal Siddiqui",
+    "eventType": "Demo Review · Luxury Wedding Reception",
+    "rating": 5,
+    "quote": "From the first floral moodboard to the final candlelit toast, Eventora turned our three-day wedding celebrations into calm, effortless memories for both families.",
+    "initials": "MB"
+  },
+  {
+    "id": "TEST-02",
+    "clientName": "Kamran Raza",
+    "eventType": "Demo Review · Corporate Annual Gala",
+    "rating": 5,
+    "quote": "Their coordination team managed 400 executives, stage lighting cues, and award presentations without a single delay. Every guest felt genuinely hosted.",
+    "initials": "KR"
+  },
+  {
+    "id": "TEST-03",
+    "clientName": "Nadia Farooq",
+    "eventType": "Demo Review · Brand Product Launch",
+    "rating": 5,
+    "quote": "Eventora understood our aesthetic immediately. The travertine display plinths, warm directional lighting, and press flow exceeded every expectation.",
+    "initials": "NF"
+  },
+  {
+    "id": "TEST-04",
+    "clientName": "Tariq & Farah Merchant",
+    "eventType": "Demo Review · Garden Mehndi & Private Dinner",
+    "rating": 5,
+    "quote": "They balanced vibrant floral warmth with timeless restraint. We spent the entire evening celebrating with our guests instead of worrying about logistics.",
+    "initials": "TM"
+  }
+]

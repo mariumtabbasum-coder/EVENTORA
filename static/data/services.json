@@ -1,0 +1,102 @@
+[
+  {
+    "id": "SRV-01",
+    "number": "01",
+    "title": "Weddings & Celebrations",
+    "tagline": "From intimate nikah ceremonies to multi-day grand receptions.",
+    "description": "We create unforgettable weddings and celebrations with thoughtful design, beautiful details and seamless coordination.",
+    "image": "/static/images/agency-ivory-wedding.jpg",
+    "included": [
+      "Wedding planning",
+      "Engagement events",
+      "Mehndi",
+      "Baraat",
+      "Walima",
+      "Anniversary celebrations",
+      "Private celebrations"
+    ],
+    "inquiryType": "Wedding"
+  },
+  {
+    "id": "SRV-02",
+    "number": "02",
+    "title": "Corporate Events",
+    "tagline": "Executive gatherings structured for clarity, hospitality, and brand poise.",
+    "description": "We design and manage professional corporate experiences that bring teams, clients and brands together.",
+    "image": "/static/images/event-business-summit.jpg",
+    "included": [
+      "Corporate conferences",
+      "Business meetings",
+      "Seminars",
+      "Networking events",
+      "Annual dinners",
+      "Award ceremonies"
+    ],
+    "inquiryType": "Corporate Event"
+  },
+  {
+    "id": "SRV-03",
+    "number": "03",
+    "title": "Birthday & Private Events",
+    "tagline": "Warm, intimate hosting tailored around personal milestones.",
+    "description": "From intimate gatherings to extravagant celebrations, we create personalized events that reflect your personality and vision.",
+    "image": "/static/images/agency-luxury-birthday.jpg",
+    "included": [
+      "Birthday parties",
+      "Private dinners",
+      "Family celebrations",
+      "Themed parties",
+      "Anniversary parties"
+    ],
+    "inquiryType": "Birthday"
+  },
+  {
+    "id": "SRV-04",
+    "number": "04",
+    "title": "Product Launches & Brand Events",
+    "tagline": "Tactile spatial storytelling built for press, partners, and audiences.",
+    "description": "We create immersive brand experiences, product launches and promotional events that make a lasting impression.",
+    "image": "/static/images/agency-product-launch.jpg",
+    "included": [
+      "Product launches",
+      "Brand activations",
+      "Promotional events",
+      "Influencer events",
+      "Media launches"
+    ],
+    "inquiryType": "Product Launch"
+  },
+  {
+    "id": "SRV-05",
+    "number": "05",
+    "title": "Exhibitions & Special Events",
+    "tagline": "Structured floor plans, exhibitor flow, and cultural showcases at scale.",
+    "description": "We coordinate exhibitions, special events and large-scale experiences with professional planning and execution.",
+    "image": "/static/images/blog-pavilion.jpg",
+    "included": [
+      "Exhibitions",
+      "Trade shows",
+      "Cultural events",
+      "Charity events",
+      "Special occasions"
+    ],
+    "inquiryType": "Exhibition"
+  },
+  {
+    "id": "SRV-06",
+    "number": "06",
+    "title": "Event Production & Decor",
+    "tagline": "Architectural staging, floral sculpture, lighting design, and venue styling.",
+    "description": "We transform spaces with creative event design, decor, lighting, stage production and styling.",
+    "image": "/static/images/blog-lighting.jpg",
+    "included": [
+      "Event decor",
+      "Floral arrangements",
+      "Stage design",
+      "Lighting",
+      "Furniture",
+      "Venue styling"
+    ],
+    "inquiryType": "Other"
+  }
+]

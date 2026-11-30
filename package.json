@@ -1,0 +1,10 @@
+{
+  "name": "eventora",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "dev": "python3 app.py",
+    "build": "python3 -m py_compile app.py",
+    "lint": "python3 -m py_compile app.py"
+  }
+}
