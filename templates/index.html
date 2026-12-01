@@ -35,10 +35,11 @@
           data-bs-target="#mainNavCollapse"
           aria-controls="mainNavCollapse"
           aria-expanded="false"
-          aria-label="Toggle navigation"
+          aria-label="Open navigation menu"
         >
-          <span class="toggler-line"></span>
-          <span class="toggler-line"></span>
+          <span class="toggler-line" aria-hidden="true"></span>
+          <span class="toggler-line" aria-hidden="true"></span>
+          <span class="toggler-line" aria-hidden="true"></span>
         </button>
 
         <div class="collapse navbar-collapse" id="mainNavCollapse">
@@ -149,14 +150,9 @@
             <p class="editorial-kicker">Selected Commissions (Demo Showcase)</p>
             <h2 class="section-heading">Our Event <em>Portfolio</em></h2>
           </div>
-          <div class="portfolio-meta-actions">
-            <p class="section-intro-copy mb-2">
-              Curated productions demonstrating how architectural styling, lighting, and precision coordination unite across diverse occasions.
-            </p>
-            <a href="/api/projects.xml" target="_blank" rel="noopener" class="xml-feed-link">
-              <i class="bi bi-filetype-xml" aria-hidden="true"></i> View Portfolio XML Feed
-            </a>
-          </div>
+          <p class="section-intro-copy">
+            Curated productions demonstrating how architectural styling, lighting, and precision coordination unite across diverse occasions.
+          </p>
         </div>
 
         <div class="filter-bar" id="portfolioFilters" role="tablist" aria-label="Filter portfolio projects by category">
@@ -353,6 +349,10 @@
                 <div class="wizard-progress-bar-fill" id="wizardProgressFill" style="width: 25%;"></div>
               </div>
 
+              <div id="inquiryConfirmationPanel" class="inquiry-confirmation d-none" aria-live="polite">
+                <!-- Populated on successful submission -->
+              </div>
+
               <form id="eventInquiryForm" novalidate>
                 <!-- Step 1 -->
                 <div class="wizard-step active" data-step="1">
@@ -446,6 +446,8 @@
                     <div class="col-md-6">
                       <label for="inqTheme" class="form-label studio-label">Event Theme / Style</label>
                       <input type="text" class="form-control studio-input" id="inqTheme" name="eventTheme" placeholder="e.g., Ivory &amp; Champagne Candlelight, Garden Mehndi" />
+                      <small class="field-hint">Optional — min 3 characters if entered</small>
+                      <div class="field-error" data-error-for="eventTheme"></div>
                     </div>
 
                     <div class="col-md-6">
@@ -455,6 +457,7 @@
                         <option value="Shortlisting venues">Shortlisting venues</option>
                         <option value="Need Eventora venue sourcing">Need Eventora venue sourcing</option>
                       </select>
+                      <div class="field-error" data-error-for="venueStatus"></div>
                     </div>
                   </div>
                 </div>
@@ -500,6 +503,8 @@
                   <div>
                     <label for="inqDetails" class="form-label studio-label">Additional Details &amp; Priorities</label>
                     <textarea class="form-control studio-input" id="inqDetails" name="additionalDetails" rows="3" placeholder="Tell us about multi-day schedules, key moments, floral preferences, or production needs..."></textarea>
+                    <small class="field-hint">Optional — at least 2 words (10+ characters) if entered</small>
+                    <div class="field-error" data-error-for="additionalDetails"></div>
                   </div>
                 </div>
 
@@ -525,8 +530,8 @@
                     </div>
                     <div class="col-md-4">
                       <label for="inqPhone" class="form-label studio-label">Phone / WhatsApp <span class="req">*</span></label>
-                      <input type="tel" class="form-control studio-input" id="inqPhone" name="phone" placeholder="03001234567" inputmode="numeric" maxlength="11" pattern="^\d{11}$" title="Enter an exact 11-digit phone number" autocomplete="tel" required />
-                      <small class="field-hint">Exact 11 digits (e.g., 03001234567)</small>
+                      <input type="tel" class="form-control studio-input" id="inqPhone" name="phone" placeholder="03001234567" inputmode="tel" maxlength="20" title="Enter a valid 10 to 15-digit phone number" autocomplete="tel" required />
+                      <small class="field-hint">10–15 digits (e.g., 03001234567)</small>
                       <div class="field-error" data-error-for="phone"></div>
                     </div>
                   </div>
@@ -552,10 +557,6 @@
                   </div>
                 </div>
               </form>
-
-              <div id="inquiryConfirmationPanel" class="inquiry-confirmation d-none" aria-live="polite">
-                <!-- Populated on successful submission -->
-              </div>
             </div>
           </div>
         </div>
@@ -823,6 +824,10 @@
               <h3 class="consultation-title">Request a Consultation</h3>
               <p class="consultation-subtitle">Prefer a quick message before completing the full quotation wizard? Write to our planning desk directly.</p>
 
+              <div id="contactConfirmationPanel" class="inquiry-confirmation d-none" aria-live="polite">
+                <!-- Populated on successful submission -->
+              </div>
+
               <form id="contactConsultationForm" novalidate>
                 <div class="row g-3">
                   <div class="col-md-6">
@@ -839,8 +844,8 @@
                   </div>
                   <div class="col-md-6">
                     <label for="conPhone" class="form-label studio-label-light">Phone Number <span class="req">*</span></label>
-                    <input type="tel" class="form-control studio-input-light" id="conPhone" name="phone" placeholder="03001234567" inputmode="numeric" maxlength="11" pattern="^\d{11}$" title="Enter an exact 11-digit phone number" autocomplete="tel" required />
-                    <small class="field-hint">Exact 11 digits (e.g., 03001234567)</small>
+                    <input type="tel" class="form-control studio-input-light" id="conPhone" name="phone" placeholder="03001234567" inputmode="tel" maxlength="20" title="Enter a valid 10 to 15-digit phone number" autocomplete="tel" required />
+                    <small class="field-hint">10–15 digits (e.g., 03001234567)</small>
                     <div class="field-error" data-con-error="phone"></div>
                   </div>
                   <div class="col-md-6">
@@ -857,11 +862,14 @@
                   </div>
                   <div class="col-12">
                     <label for="conDate" class="form-label studio-label-light">Tentative Date or Month</label>
-                    <input type="text" class="form-control studio-input-light" id="conDate" name="preferredDate" placeholder="e.g., November 2026" />
+                    <input type="text" class="form-control studio-input-light" id="conDate" name="preferredDate" placeholder="e.g., November 2026 or 15 Nov 2026" />
+                    <small class="field-hint">Optional — enter a valid month &amp; year or calendar date</small>
+                    <div class="field-error" data-con-error="preferredDate"></div>
                   </div>
                   <div class="col-12">
                     <label for="conMessage" class="form-label studio-label-light">Event Notes <span class="req">*</span></label>
                     <textarea class="form-control studio-input-light" id="conMessage" name="message" rows="3" placeholder="Tell us about your vision, location, and how we can help..." required></textarea>
+                    <small class="field-hint">At least 2 words (10+ characters)</small>
                     <div class="field-error" data-con-error="message"></div>
                   </div>
                 </div>
@@ -890,11 +898,7 @@
           </a>
           <p class="footer-tagline">Your Vision. Our Creation. An Unforgettable Experience.</p>
           <p class="footer-note">Full-service event planning, bespoke spatial decor, and seamless on-site coordination for weddings, corporate galas, private parties, and brand launches.</p>
-          <div class="footer-socials" aria-label="Social links">
-            <a href="#contact" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
-            <a href="#contact" aria-label="Pinterest"><i class="bi bi-pinterest" aria-hidden="true"></i></a>
-            <a href="#contact" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
-          </div>
+          <div class="footer-socials" id="footerSocials" aria-label="EVENTORA Social Media Links"></div>
         </div>
 
         <div class="footer-links-col">
@@ -916,7 +920,7 @@
             <li><a href="#services">Corporate Events</a></li>
             <li><a href="#services">Product Launches</a></li>
             <li><a href="#services">Event Production &amp; Decor</a></li>
-            <li><a href="/api/projects.xml" target="_blank" rel="noopener">Portfolio XML Feed</a></li>
+            <li><a href="#gallery">Curated Gallery</a></li>
           </ul>
         </div>
 
